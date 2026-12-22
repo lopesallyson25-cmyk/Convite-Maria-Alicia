@@ -37,17 +37,20 @@ body{
 }
 
 .card{
-  width:min(100%,520px);
+  width:100%;
+  max-width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  box-sizing:border-box;
   background:rgba(255,255,255,.94);
-  border:2px solid #f4c1ce;
-  border-radius:30px;
+  border:0;
+  border-radius:0;
   overflow:hidden;
-  box-shadow:0 20px 60px #a64a642b;
+  box-shadow:none;
   text-align:center;
   position:relative;
   display:none;
 }
-
 .hero{
   padding:36px 24px 30px;
   background:radial-gradient(circle at 50% 0,#fff 0,#ffe4eb 62%,#ffd3df 100%);
