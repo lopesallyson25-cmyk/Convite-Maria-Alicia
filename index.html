@@ -21,15 +21,19 @@ html{scroll-behavior:smooth}
 
 body{
   margin:0;
-  padding:24px 14px;
+  padding:0;
   font-family:Georgia,'Times New Roman',serif;
   background:radial-gradient(circle at 15% 10%,#fff 0,transparent 30%),
   linear-gradient(145deg,#ffe7ed,#fff8ef 55%,#f8d5d8);
   color:var(--ink);
   min-height:100vh;
+  min-height:100dvh;
   display:flex;
   align-items:center;
   justify-content:center;
+  width:100%;
+  box-sizing:border-box;
+  overflow-x:hidden;
 }
 
 .card{
