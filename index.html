@@ -138,7 +138,23 @@ footer span{font-size:11px}
 @keyframes sceneBreath{0%,100%{transform:scale(1) translateY(0);filter:saturate(1)}50%{transform:scale(1.045) translateY(-5px);filter:saturate(1.08)}}
 @keyframes strawberryDrift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-19px) rotate(10deg)}}
 /* Sem 0%: a abertura parte da posição em que a imagem estava no toque */
-@keyframes sceneOpen{45%{transform:scale(1.12);filter:brightness(1.22) saturate(1.2);opacity:1}100%{transform:scale(1.2);filter:brightness(1.5) saturate(1.25);opacity:.15}}
+@keyframes sceneOpen{
+  0%{
+    transform:scale(1.045) translateY(-5px);
+    filter:brightness(1) saturate(1.08);
+    opacity:1;
+  }
+  45%{
+    transform:scale(1.12);
+    filter:brightness(1.22) saturate(1.2);
+    opacity:1;
+  }
+  100%{
+    transform:scale(1.2);
+    filter:brightness(1.5) saturate(1.25);
+    opacity:.15;
+  }
+}
 @keyframes berryLift{to{transform:translateY(-150px) rotate(35deg) scale(1.35);opacity:0}}
 @keyframes magicFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(0)}35%{opacity:1;transform:translate(-50%,-50%) scale(1.6) rotate(90deg)}100%{opacity:0;transform:translate(-50%,-50%) scale(2.8) rotate(180deg)}}
 @media(max-height:720px){.storyboard-card{padding:10px;width:min(100%,420px)}.story-stage{max-height:66vh}.cover-foot{margin:9px 0 0}}
