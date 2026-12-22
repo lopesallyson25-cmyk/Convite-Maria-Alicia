@@ -259,12 +259,12 @@ function openFruitBox(){
  if(opened)return; opened=true; stage.classList.remove('speaking');
  stage.querySelectorAll('.story-frame,.story-berry').forEach(el=>{el.style.transform=getComputedStyle(el).transform;});
  stage.classList.add('playing');
- setTimeout(()=>{cover.style.transition='opacity .8s ease';cover.style.opacity='0';},1400);
+ setTimeout(()=>{cover.style.transition='opacity 1s ease';cover.style.opacity='0';},3500);
  setTimeout(async()=>{
   cover.style.display='none';document.getElementById('invitation').style.display='block';
   const s=document.getElementById('song');
   if(s){try{await s.play();document.getElementById('musicBtn').textContent='⏸ Pausar música';}catch(e){}}
- },2200);
+},4300);
 }
 function speakThenOpen(){
  if(opened||speaking)return; speaking=true; stage.classList.add('speaking');
