@@ -405,6 +405,54 @@ footer span{font-size:11px}
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;scroll-behavior:auto!important}
 }
+
+  /* AJUSTE DEFINITIVO DA CAPA */
+
+.cover{
+  padding:0 !important;
+  display:grid !important;
+  place-items:center !important;
+  overflow:hidden !important;
+}
+
+.cover-card{
+  width:100% !important;
+  max-width:none !important;
+  height:100dvh !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  animation:none !important;
+}
+
+.cover-kicker,
+.cover-foot{
+  display:none !important;
+}
+
+.story-stage{
+  position:fixed !important;
+  inset:0 !important;
+  width:100vw !important;
+  height:100vh !important;
+  height:100dvh !important;
+  max-height:none !important;
+  aspect-ratio:auto !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  overflow:hidden !important;
+  z-index:20 !important;
+}
+
+.story-frame{
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+}
+  
 </style>
 </head>
 
